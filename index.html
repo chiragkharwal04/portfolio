@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chirag Kharwal — UI/UX & Web Designer</title>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div id="cur"></div>
+  <div id="cur-ring"></div>
+
+
+
+  <!-- Preloader -->
+
+  <div id="preloader">
+    <div class="pre-logo">Chirag Portfolio</div>
+    <div class="pre-bar">
+      <div class="pre-fill" id="pre-fill"></div>
+    </div>
+  </div>
+
+
+
+  <!-- Nav -->
+
+  <nav>
+    <div class="nav-logo">CHIRAG KHARWAL</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#portfolio">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+
+
+
+  <!-- Hero -->
+
+  <div id="hero">
+    <canvas id="three-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-eyebrow" id="h-eye">UI/UX Designer & Video Editor </div>
+      <h1 class="hero-name" id="h-name">Chirag_Kharwal</h1>
+      <p class="hero-title" id="h-title">Designing clean digital experiences that improve usability and business impact.
+      </p>
+      <button class="hero-cta" id="h-cta"
+        onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">View Work
+        <span>→</span></button>
+      <a href="pdf/CV chirag.pdf" class="hero-cta hero-resume" target="_blank" rel="noopener" open>My Resume
+        <span>→</span></a>
+    </div>
+    <div class="hero-scroll"><span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+
+
+
+  <!-- About -->
+
+  <section id="about">
+    <div class="about-bg">
+      <video class="about-bg-video" autoplay muted loop playsinline>
+        <source src="Video/bg final.MOV" type="video/mp4">
+      </video>
+      <div class="about-overlay"></div>
+    </div>
+
+    <div class="about-grid">
+      <div>
+        <div class="sec-label-reveal">About Me</div>
+        <div class="about-text" id="h-eye">Hi, I'm Chirag Kharwal, a passionate UI/UX Designer and Video Editor</div>
+        <p class="sec-sub reveal">who loves turning ideas into engaging digital experiences. I enjoy creating clean,
+          user-friendly designs that not only look visually appealing but also solve real user problems. From
+          wireframes and prototypes to polished interfaces, I focus on designing experiences that feel simple,
+          intuitive, and meaningful.
+        </p>
+        <p class="sec-sub reveal">My goal is to combine creativity, functionality, and storytelling to create
+          experiences that leave a lasting impact on users and audiences alike.
+        </p>
+        <img
+          src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png"
+          alt="" class="deco-img" style="bottom:8%;left:8%;width:clamp(70px,10vw,170px);" data-delay="250" />
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Skills -->
+
+  <section class="my-skill" id="skill">
+    <div class="label">Skills & Expertise</div>
+
+    <!-- Row 1 — forward -->
+    <div class="row">
+      <div class="track" style="--spd:30s" id="r1"></div>
+    </div>
+
+    <!-- Row 2 — reverse -->
+    <div class="row">
+      <div class="track reverse" style="--spd:24s" id="r2"></div>
+    </div>
+
+    <!-- Row 3 — forward, slower -->
+    <div class="row">
+      <div class="track" style="--spd:36s" id="r3"></div>
+    </div>
+
+
+  </section>
+
+
+
+  <!-- Software Skills -->
+
+  <section id="software-skills" style="max-width:1200px">
+    
+    <h2 class="sec-title reveal">Software <span>Skills</span></h2>
+    <div class="software-skills-grid" id="skills-grid"></div>
+  </section>
+
+
+
+  <!-- Portfolio -->
+
+  <section id="portfolio" style="max-width:1200px">
+    <div class="sec-label reveal">Selected Work</div>
+    <h2 class="sec-title reveal">Featured <span>Projects</span></h2>
+
+    <!-- Cards -->
+    <div class="cards-wrapper">
+
+      <!-- Card 1 -->
+      <div class="card" data-card>
+        <div class="card-img">
+          <img src="img/iPhone 16 Pro.png" alt="Design System" />
+        </div>
+        <div class="card-content">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div class="card-label">UI UX Design</div>
+            <span class="card-num">01 / 04</span>
+          </div>
+          <h3 class="card-title">Travel Booking & Trip Planning App</h3>
+          <p class="card-sub">A modern travel app designed to help users discover destinations, plan trips, and book
+            experiences with ease.</p>
+          <div class="card-pills">
+            <span class="pill">Mobile UI</span>
+            <span class="pill">Figma</span>
+            <span class="pill">Visual Design</span>
+          </div>
+          <a href="https://www.figma.com/design/4Xn1bDRCEmGi4nUr1WyoXy/Travels-App?node-id=0-1&t=d78kxYJ1fwZXBGur-1" target="_blank" rel="noopener" class="card-cta" style="text-decoration:none;">
+            See Design
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8h10M9 4l4 4-4 4" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card" data-card>
+        <div class="card-img">
+          <img src="img/MacBook 01.png" alt="Developer Experience" />
+        </div>
+        <div class="card-content">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div class="card-label"
+              style="border-color:rgba(34,197,94,.3);background:rgba(34,197,94,.08);color:#86efac;">Web Design</div>
+            <span class="card-num">02 / 04</span>
+          </div>
+          <h3 class="card-title">E-Commerce Website Design</h3>
+          <p class="card-sub">A modern fashion e-commerce website designed to deliver a seamless shopping experience
+            from product discovery to checkout.</p>
+          <div class="card-pills">
+            <span class="pill">User Interface</span>
+            <span class="pill">HTML & CSS</span>
+            <span class="pill">Responsive Design</span>
+          </div>
+          <a href="https://chiragkharwal04.github.io/Clothes-Website/" target="_blank" rel="noopener" class="card-cta" style="color:#22c55e;">
+            See Website
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8h10M9 4l4 4-4 4" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card" data-card>
+        <div class="card-img">
+          <img src="img/iPhone 15 Pro.png" alt="Animations" />
+        </div>
+        <div class="card-content">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div class="card-label"
+              style="border-color:rgba(239,68,68,.3);background:rgba(239,68,68,.08);color:#fca5a5;">App Showcase</div>
+            <span class="card-num">03 / 04</span>
+          </div>
+          <h3 class="card-title">Cinematic animations built in</h3>
+          <p class="card-sub">Crafting high-impact short videos optimized for social media, marketing, and brand
+            engagement.</p>
+          <div class="card-pills">
+            <span class="pill">Animation</span>
+            <span class="pill">Video Editing</span>
+            <span class="pill">Presentation Video</span>
+          </div>
+          <a href="Video/Music%20App.mp4" target="_blank" rel="noopener" class="card-cta" style="color:#ef4444;">
+            See animations
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8h10M9 4l4 4-4 4" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card" data-card>
+        <div class="card-img">
+          <img src="img/logo 01.jpg" alt="Production Ready" />
+        </div>
+        <div class="card-content">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <div class="card-label"
+              style="border-color:rgba(234,179,8,.3);background:rgba(234,179,8,.08);color:#fde047;">Logo Design</div>
+            <span class="card-num">04 / 04</span>
+          </div>
+          <h3 class="card-title">Presentation Showcase</h3>
+          <p class="card-sub">Designed distinctive logos and brand presentations for seafood and travel brands, creating memorable identities that communicate trust, quality, and adventure.</p>
+          <div class="card-pills">
+            <span class="pill">Brand Identity</span>
+            <span class="pill">Graphic Design</span>
+            <span class="pill">Visual Identity</span>
+          </div>
+          <a href="pdf/Presentation_2.jpg.pdf" target="_blank" rel="noopener" class="card-cta" style="color:#eab308;">
+            See Presentation
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 8h10M9 4l4 4-4 4" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+
+      
+
+
+    </div>
+
+  </section>
+
+
+
+
+
+
+  <!-- social media post-->
+
+  <section class="container-post">
+
+      <div class="hero">
+      <div class="hero-label"><span></span>Move your cursor</div>
+      <h1>Social Media<br /><em>Posts</em></h1>
+    </div>
+
+  </section>
+
+
+
+
+
+
+
+
+
+  <!-- Services -->
+
+  <section id="services" style="max-width:1200px">
+    <div class="sec-label-reveal">What I Do</div>
+    <h2 class="sec-title reveal">My <span>Services</span></h2>
+    <div class="svc-grid">
+      <div class="svc-card reveal">
+        <div class="svc-icon">🎨</div>
+        <div class="svc-title">UI/UX Design</div>
+        <div class="svc-desc">End-to-end product design from wireframes to pixel-perfect specs and design systems.</div>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon">💻</div>
+        <div class="svc-title">Website Design</div>
+        <div class="svc-desc">Building responsive, visually appealing, and conversion-focused website designs.</div>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon">🎬</div>
+        <div class="svc-title">Video Editing</div>
+        <div class="svc-desc">Editing professional videos with smooth transitions, effects, and storytelling.</div>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon">✨</div>
+        <div class="svc-title">Graphic Design</div>
+        <div class="svc-desc">Creating social media posts, banners, logos, and marketing creatives.</div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <!-- Contact -->
+
+  <section id="contact" style="max-width:1200px">
+    <div class="sec-label-reveal">Get In Touch</div>
+    <h2 class="sec-title reveal">Let's <span>create</span> something extraordinary</h2>
+    <div class="contact-inner">
+      <div class="reveal">
+        <p>Available for freelance projects, full-time roles, and creative collaborations. Let's talk about your vision.
+        </p>
+        <div class="social-links">
+          <a href="mailto:chiragkharwal04@gmail.com" class="soc-link">
+            <div class="soc-icon">📧</div><span>chiragkharwal04@gmail.com</span>
+          </a>
+          <a href="https://www.behance.net/chiragkharwal" class="soc-link">
+            <div class="soc-icon">💼</div><span>Behance.net/chiragkharwal</span>
+          </a>
+          <a href="https://drive.google.com/drive/folders/1lyMmKwFxgTlnDM-LtQEFaqGh2isPUyAC?usp=sharing"
+            class="soc-link">
+            <div class="soc-icon">🎞️</div><span>Portfolio / Showreel</span>
+          </a>
+          <a href="tel:+918750523166" class="soc-link">
+            <div class="soc-icon">📞</div><span>+91 8750523166</span>
+          </a>
+          <a href="https://www.instagram.com/chiragkharwal_" class="soc-link">
+            <div class="soc-icon">🅾</div><span>@chiragkharwal_</span>
+          </a>
+        </div>
+      </div>
+
+
+      <div class="glass-form reveal">
+        <div class="form-row">
+          <div class="form-group"><label>Name</label><input type="text" id="f-name" placeholder="Your name" /></div>
+          <div class="form-group"><label>Email</label><input type="email" id="f-email" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-group"><label>Message</label><textarea id="f-msg"
+            placeholder="Tell me about your project..."></textarea></div>
+        <button class="submit-btn" id="submitBtn" onclick="handleSubmit()">Send Message</button>
+      </div>
+      
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Chirag Kharwal · Designed & Built with passion · All rights reserved</p>
+  </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Three.js -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+
+
+
+
+    // ── Preloader ──
+
+    const fill = document.getElementById('pre-fill');
+    let prog = 0;
+    const preInt = setInterval(() => {
+      prog = Math.min(prog + Math.random() * 12, 100);
+      fill.style.width = prog + '%';
+      if (prog >= 100) {
+        clearInterval(preInt);
+        setTimeout(() => {
+          document.getElementById('preloader').classList.add('hide');
+          initHeroAnims();
+        }, 300);
+      }
+    }, 80);
+
+
+
+    // ── Cursor ──
+
+    const cur = document.getElementById('cur'), ring = document.getElementById('cur-ring');
+    let cx = 0, cy = 0;
+    document.addEventListener('mousemove', e => {
+      cx = e.clientX; cy = e.clientY;
+      cur.style.left = cx + 'px'; cur.style.top = cy + 'px';
+      ring.style.left = cx + 'px'; ring.style.top = cy + 'px';
+    });
+    document.querySelectorAll('button,a,.proj-card,.svc-card,.test-card,.skill-pill').forEach(el => {
+      el.addEventListener('mouseenter', () => { ring.style.width = '60px'; ring.style.height = '60px'; ring.style.borderColor = 'rgba(124,106,255,.8)'; });
+      el.addEventListener('mouseleave', () => { ring.style.width = '36px'; ring.style.height = '36px'; ring.style.borderColor = 'rgba(124,106,255,.5)'; });
+    });
+
+
+
+    // ── Three.js Scene ──
+
+    const canvas = document.getElementById('three-canvas');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 200);
+    camera.position.set(0, 0, 6);
+
+
+
+    // Lights
+
+    const ambL = new THREE.AmbientLight(0x111122, 1.5);
+    scene.add(ambL);
+    const pL1 = new THREE.PointLight(0x7c6aff, 8, 20);
+    pL1.position.set(4, 4, 4);
+    scene.add(pL1);
+    const pL2 = new THREE.PointLight(0xff6ac1, 6, 20);
+    pL2.position.set(-4, -2, 3);
+    scene.add(pL2);
+    const pL3 = new THREE.PointLight(0x00d4ff, 4, 15);
+    pL3.position.set(0, -5, -2);
+    scene.add(pL3);
+
+
+
+    // Main 3D object — Toroidal Knot
+
+    const knotGeo = new THREE.TorusKnotGeometry(1.2, 0.38, 128, 20, 2, 3);
+    const knotMat = new THREE.MeshStandardMaterial({
+      color: 0x1a1a3a, metalness: 0.9, roughness: 0.15,
+      emissive: 0x2a1a6a, emissiveIntensity: 0.3
+    });
+    const knot = new THREE.Mesh(knotGeo, knotMat);
+    scene.add(knot);
+
+
+
+    // Wireframe overlay
+
+    const wireMat = new THREE.MeshBasicMaterial({ color: 0x7c6aff, wireframe: true, opacity: 0.08, transparent: true });
+    const wireKnot = new THREE.Mesh(knotGeo, wireMat);
+    scene.add(wireKnot);
+
+
+
+    // Ring orbits
+
+    const ringGeo = new THREE.TorusGeometry(2.2, 0.012, 8, 80);
+    const ringMat = new THREE.MeshBasicMaterial({ color: 0x7c6aff, opacity: 0.25, transparent: true });
+    const ring1 = new THREE.Mesh(ringGeo, ringMat);
+    ring1.rotation.x = Math.PI / 4;
+    scene.add(ring1);
+    const ring2 = new THREE.Mesh(new THREE.TorusGeometry(2.8, 0.008, 8, 80),
+      new THREE.MeshBasicMaterial({ color: 0xff6ac1, opacity: 0.15, transparent: true }));
+    ring2.rotation.x = Math.PI / 3;
+    ring2.rotation.z = Math.PI / 5;
+    scene.add(ring2);
+
+
+
+    // Particle system
+
+    const N = 1200;
+    const pPos = new Float32Array(N * 3);
+    const pSizes = new Float32Array(N);
+    for (let i = 0; i < N; i++) {
+      const r = 5 + Math.random() * 10;
+      const theta = Math.random() * Math.PI * 2;
+      const phi = Math.acos(2 * Math.random() - 1);
+      pPos[i * 3] = r * Math.sin(phi) * Math.cos(theta);
+      pPos[i * 3 + 1] = r * Math.sin(phi) * Math.sin(theta);
+      pPos[i * 3 + 2] = r * Math.cos(phi);
+      pSizes[i] = Math.random() * 2.5 + 0.5;
+    }
+    const pGeo = new THREE.BufferGeometry();
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+    pGeo.setAttribute('size', new THREE.BufferAttribute(pSizes, 1));
+    const pMat = new THREE.PointsMaterial({ color: 0xaaaadd, size: 0.04, transparent: true, opacity: 0.6, sizeAttenuation: true });
+    scene.add(new THREE.Points(pGeo, pMat));
+
+
+
+    // Mouse influence
+
+    let mx = 0, my = 0;
+    document.addEventListener('mousemove', e => {
+      mx = (e.clientX / window.innerWidth - 0.5) * 2;
+      my = -(e.clientY / window.innerHeight - 0.5) * 2;
+    });
+
+
+
+    // Resize
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+
+
+    // Animation loop
+
+    let t = 0;
+    (function animate() {
+      requestAnimationFrame(animate);
+      t += 0.008;
+
+      knot.rotation.x += 0.003;
+      knot.rotation.y += 0.005;
+      knot.rotation.x += (my * 0.1 - knot.rotation.x) * 0.02;
+      knot.rotation.y += (mx * 0.1 - knot.rotation.y) * 0.02;
+      wireKnot.rotation.copy(knot.rotation);
+
+      ring1.rotation.z += 0.004;
+      ring2.rotation.y += 0.003;
+
+      pL1.position.x = Math.sin(t * 1.2) * 5;
+      pL1.position.y = Math.cos(t * 0.8) * 4;
+      pL2.position.x = Math.cos(t * 0.9) * -5;
+      pL2.position.z = Math.sin(t) * 4;
+
+      camera.position.x += (mx * 0.4 - camera.position.x) * 0.03;
+      camera.position.y += (my * 0.3 - camera.position.y) * 0.03;
+      camera.lookAt(scene.position);
+
+      renderer.render(scene, camera);
+    })();
+
+    const hNameEl = document.getElementById('h-name');
+    const hNameText = hNameEl.textContent.trim();
+    const hNameChars = [...hNameText];
+    hNameEl.textContent = '';
+    const hNameSpans = hNameChars.map(char => {
+      const span = document.createElement('span');
+      span.textContent = char;
+      span.style.fontVariationSettings = "'wght' 800, 'wdth' 100, 'ital' 0";
+      hNameEl.appendChild(span);
+      return span;
+    });
+
+    const nameMouse = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
+    const nameCursor = { ...nameMouse };
+
+    window.addEventListener('mousemove', e => {
+      nameCursor.x = e.clientX;
+      nameCursor.y = e.clientY;
+    });
+    window.addEventListener('touchmove', e => {
+      if (e.touches[0]) {
+        nameCursor.x = e.touches[0].clientX;
+        nameCursor.y = e.touches[0].clientY;
+      }
+    }, { passive: true });
+
+    const nameDist = (a, b) => Math.hypot(b.x - a.x, b.y - a.y);
+    const nameAttr = (d, maxD, minV, maxV) => Math.max(minV, maxV - Math.abs((maxV * d) / maxD) + minV);
+
+    function animateHeroName() {
+      nameMouse.x += (nameCursor.x - nameMouse.x) / 15;
+      nameMouse.y += (nameCursor.y - nameMouse.y) / 15;
+      const maxDist = hNameEl.getBoundingClientRect().width * 0.55;
+      hNameSpans.forEach(span => {
+        const r = span.getBoundingClientRect();
+        const cx = r.left + r.width / 2;
+        const cy = r.top + r.height / 2;
+        const d = nameDist(nameMouse, { x: cx, y: cy });
+        const wdth = Math.floor(nameAttr(d, maxDist, 40, 200));
+        const wght = Math.floor(nameAttr(d, maxDist, 300, 900));
+        const ital = nameAttr(d, maxDist, 0, 1).toFixed(2);
+        span.style.fontVariationSettings = `'wght' ${wght}, 'wdth' ${wdth}, 'ital' ${ital}`;
+      });
+      requestAnimationFrame(animateHeroName);
+    }
+    animateHeroName();
+
+
+    // ── Hero entrance animations ──
+
+    function initHeroAnims() {
+      const els = [
+        { el: document.getElementById('h-eye'), d: 100 },
+        { el: document.getElementById('h-name'), d: 250 },
+        { el: document.getElementById('h-title'), d: 450 },
+        { el: document.getElementById('h-cta'), d: 650 },
+        { el: document.querySelector('.hero-resume'), d: 700 },
+      ];
+      els.forEach(({ el, d }) => {
+        if (!el) return;
+        setTimeout(() => {
+          el.style.transition = 'opacity .8s, transform .8s';
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }, d);
+      });
+    }
+
+
+
+    // ── Scroll reveal ──
+
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          revealObs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+
+
+
+
+
+    // IntersectionObserver scroll-reveal
+    const cards = document.querySelectorAll('[data-card]');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    cards.forEach(c => io.observe(c));
+
+
+
+
+
+
+
+
+
+    // ── 3D tilt on project cards ──
+
+    document.querySelectorAll('.proj-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - 0.5;
+        const py = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = `perspective(800px) rotateY(${px * 16}deg) rotateX(${-py * 16}deg) translateZ(8px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = 'perspective(800px) rotateY(0) rotateX(0) translateZ(0)';
+        card.style.transition = 'transform .5s ease';
+      });
+    });
+
+
+
+    // ── Contact form ──
+
+    function handleSubmit() {
+      const n = document.getElementById('f-name').value;
+      const e = document.getElementById('f-email').value;
+      const m = document.getElementById('f-msg').value;
+      if (!n || !e || !m) { alert('Please fill in all fields.'); return; }
+      console.log('Form submission:', { name: n, email: e, message: m });
+      const btn = document.getElementById('submitBtn');
+      btn.textContent = '✓ Message Sent!';
+      btn.classList.add('sent');
+      document.getElementById('f-name').value = '';
+      document.getElementById('f-email').value = '';
+      document.getElementById('f-msg').value = '';
+      setTimeout(() => { btn.textContent = 'Send Message'; btn.classList.remove('sent'); }, 3000);
+    }
+
+
+
+    // ── Staggered reveal for grids ──
+
+    ['proj-grid', 'svc-grid', 'test-grid', 'about-skills'].forEach(cls => {
+      const parent = document.querySelector('.' + cls);
+      if (!parent) return;
+      const children = parent.querySelectorAll('.reveal');
+      children.forEach((c, i) => c.style.transitionDelay = (i * 0.12) + 's');
+    });
+
+
+
+    const rows = [
+      [
+        { icon: '🎨', name: 'Design Systems', c: '#a78bfa' },
+        { icon: '📐', name: 'Visual Hierarchy', c: '#67e8f9' },
+        { icon: '📱', name: 'Responsive Design', c: '#fde68a' },
+        { icon: '✨', name: 'Visual Storytelling', c: '#86efac' },
+        { icon: '🔤', name: 'Typography', c: '#60a5fa' },
+        { icon: '🔍', name: 'User Research', c: '#d4d4d8' },
+        { icon: '🗺️', name: 'User Flows', c: '#60a5fa' },
+        { icon: '✏️', name: 'Wireframing', c: '#fb923c' },
+      ],
+      [
+        { icon: '🧱', name: 'Bootstrap', c: '#5eead4' },
+        { icon: '🖥️', name: 'Web Layout Design', c: '#67e8f9' },
+        { icon: '📽️', name: 'Video Editing', c: '#93c5fd' },
+        { icon: '🎨', name: 'Graphic Design', c: '#86efac' },
+        { icon: '🖌️', name: 'Visual Design', c: '#fb923c' },
+        { icon: '🍃', name: 'Motion Graphics', c: '#fca5a5' },
+        { icon: '🛒', name: 'E-commerce Web Design', c: '#fbbf24' },
+        { icon: '📲', name: 'Mobile UI Design', c: '#f87171' },
+      ],
+      [
+        { icon: '🟣', name: 'Figma', c: '#a78bfa' },
+        { icon: '🎬', name: 'After Effects', c: '#d4d4d8' },
+        { icon: '🖼️', name: 'Adobe Photoshop', c: '#f472b6' },
+        { icon: '🎨', name: 'Adobe Illustrator', c: '#93c5fd' },
+        { icon: '🎞️', name: 'Premiere Pro', c: '#fca5a5' },
+        { icon: '💻', name: 'VS Code', c: '#c084fc' },
+        { icon: '⚡', name: 'Adobe XD', c: '#67e8f9' },
+        { icon: '🛰️', name: 'Antigravity', c: '#fdba74' },
+        { icon: '🌐', name: 'HTML & CSS', c: '#fb923c' },
+      ]
+    ];
+
+    rows.forEach((items, ri) => {
+      const track = document.getElementById('r' + (ri + 1));
+      // double for seamless loop
+      const doubled = [...items, ...items];
+      doubled.forEach(s => {
+        const p = document.createElement('div');
+        p.className = 'pill';
+        p.style.setProperty('--c', s.c);
+        p.innerHTML = `<span class="pill-icon">${s.icon}</span><span class="pill-name">${s.name}</span><span class="pill-dot"></span>`;
+        track.appendChild(p);
+      });
+    });
+
+
+    // ── Software Skills Ring Animation ──
+
+    const skills = [
+      {
+        label: "Photoshop",
+        pct: 85,
+        grad: ["#1a7fc1","#31A8FF"],
+        logo: "https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg"
+      },
+      {
+        label: "Illustrator",
+        pct: 75,
+        grad: ["#e07a00","#FFB829"],
+        logo: "https://upload.wikimedia.org/wikipedia/commons/f/fb/Adobe_Illustrator_CC_icon.svg"
+      },
+      {
+        label: "After Effects",
+        pct: 60,
+        grad: ["#6e6ecc","#BBBBFF"],
+        logo: "https://upload.wikimedia.org/wikipedia/commons/c/cb/Adobe_After_Effects_CC_icon.svg"
+      },
+      {
+        label: "Figma",
+        pct: 85,
+        grad: ["#c93e18","#FF7262"],
+        logo: "https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg"
+      },
+      {
+        label: "Premiere Pro",
+        pct: 70,
+        grad: ["#7C5CBF","#C0A0F0"],
+        logo: "https://upload.wikimedia.org/wikipedia/commons/4/40/Adobe_Premiere_Pro_CC_icon.svg"
+      },
+    ];
+
+    const SIZE  = 180;
+    const SW    = 8;
+    const R     = (SIZE - SW) / 2;
+    const C     = SIZE / 2;
+    const CIRC  = 2 * Math.PI * R;
+
+    const skillsGrid = document.getElementById('skills-grid');
+
+    if (skillsGrid) {
+      skills.forEach((s, i) => {
+        const targetOffset = CIRC - (CIRC * s.pct / 100);
+        const gradId = `grad-skill-${i}`;
+
+        const card = document.createElement('div');
+        card.className = 'skill';
+        card.style.animationDelay = `${i * 0.1}s`;
+
+        card.innerHTML = `
+          <div class="ring-wrap">
+            <svg viewBox="0 0 ${SIZE} ${SIZE}" xmlns="http://www.w3.org/2000/svg" style="transform:rotate(-90deg)">
+              <defs>
+                <linearGradient id="${gradId}" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%"   stop-color="${s.grad[0]}"/>
+                  <stop offset="100%" stop-color="${s.grad[1]}"/>
+                </linearGradient>
+              </defs>
+              <circle cx="${C}" cy="${C}" r="${R}" fill="none"
+                stroke="rgba(255,255,255,0.07)" stroke-width="${SW}"/>
+              <circle class="prog-ring" cx="${C}" cy="${C}" r="${R}" fill="none"
+                stroke="url(#${gradId})" stroke-width="${SW}" stroke-linecap="round"
+                stroke-dasharray="${CIRC}" stroke-dashoffset="${CIRC}"
+                data-target-offset="${targetOffset}"/>
+            </svg>
+
+            <div class="ring-inner">
+              <div class="logo-circle">
+                <img src="${s.logo}" alt="${s.label}" loading="lazy"
+                     onerror="this.style.display='none'"/>
+              </div>
+              <span class="skill-pct" data-target="${s.pct}">0%</span>
+            </div>
+          </div>
+          <span class="skill-label">${s.label}</span>
+        `;
+
+        skillsGrid.appendChild(card);
+      });
+
+      // Animate on scroll
+      const skillsIO = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          const card  = entry.target;
+          const ring  = card.querySelector('.prog-ring');
+          const pctEl = card.querySelector('.skill-pct');
+          const tgt   = parseInt(pctEl.dataset.target);
+          const tgtOffset = parseFloat(ring.dataset.targetOffset);
+
+          // ring draw
+          ring.style.transition = 'stroke-dashoffset 2s cubic-bezier(.16,1,.3,1)';
+          setTimeout(() => { ring.style.strokeDashoffset = tgtOffset; }, 80);
+
+          // counter
+          const dur = 1800, start = performance.now();
+          const tick = now => {
+            const t    = Math.min((now - start) / dur, 1);
+            const ease = 1 - Math.pow(1 - t, 3);
+            pctEl.textContent = Math.round(ease * tgt) + '%';
+            if (t < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+          skillsIO.unobserve(card);
+        });
+      }, { threshold: 0.2 });
+
+      document.querySelectorAll('#skills-grid .skill').forEach(c => skillsIO.observe(c));
+    }
+
+
+
+
+// ── social media post ──
+
+const IMAGES = [
+  'img/post-1.png',
+  'img/post-2.png',
+  'img/post-3.png',
+  'img/post-4.png',
+  'img/post-5.png',
+  'img/post-6.png',
+  'img/post-7.png',
+  'img/post-8.png',
+  'img/post-9.png',
+  'img/post-10.png',
+  'img/post-11.png',
+  'img/post-12.jpg',
+  'img/post-13.jpg',
+  'img/post-14.jpeg',
+  'img/post-15.jpeg'
+];
+
+const TRAIL_DISTANCE = 100;
+const MAX_POOL = 20;
+const SIZES = [
+  { w: 160, h: 220 },
+  { w: 140, h: 180 },
+  { w: 180, h: 240 },
+  { w: 120, h: 160 },
+  { w: 200, h: 260 },
+];
+
+// Get the container-post element for scoping
+const trailContainer = document.querySelector('.container-post');
+let isOverContainer = false;
+
+// Pre-create pool of img elements
+const pool = [];
+for (let i = 0; i < MAX_POOL; i++) {
+  const el = document.createElement('div');
+  el.className = 'trail-img';
+  const link = document.createElement('a');
+  link.target = '_blank';
+  link.rel = 'noopener';
+  const img = document.createElement('img');
+  img.draggable = false;
+  link.appendChild(img);
+  el.appendChild(link);
+  // Do not set click behavior — images should not open when clicked.
+  if (trailContainer) {
+    trailContainer.appendChild(el);
+  } else {
+    document.body.appendChild(el);
+  }
+  pool.push({ el, link, img, active: false, zIndex: 0 });
+}
+
+let mouse = { x: 0, y: 0 };
+let lastSpawn = { x: -999, y: -999 };
+let imgIndex = 0;
+let zCounter = 200;
+let poolIndex = 0;
+
+// Track mouse movement and check if over container
+window.addEventListener('mousemove', e => {
+  mouse.x = e.clientX;
+  mouse.y = e.clientY;
+
+  // Check if mouse is over the container
+  if (trailContainer) {
+    const rect = trailContainer.getBoundingClientRect();
+    isOverContainer = (
+      mouse.x >= rect.left &&
+      mouse.x <= rect.right &&
+      mouse.y >= rect.top &&
+      mouse.y <= rect.bottom
+    );
+  } else {
+    isOverContainer = true; // Fallback if container not found
+  }
+
+  // Only create trail if over container
+  if (isOverContainer) {
+    const dx = mouse.x - lastSpawn.x;
+    const dy = mouse.y - lastSpawn.y;
+    const dist = Math.sqrt(dx * dx + dy * dy);
+
+    if (dist > TRAIL_DISTANCE) {
+      spawnImage(mouse.x, mouse.y);
+      lastSpawn = { ...mouse };
+    }
+  }
+});
+
+function spawnImage(x, y) {
+  const slot = pool[poolIndex % MAX_POOL];
+  poolIndex++;
+
+  const size = SIZES[Math.floor(Math.random() * SIZES.length)];
+  const src = IMAGES[imgIndex % IMAGES.length];
+  imgIndex++;
+
+  const angle = (Math.random() - 0.5) * 24; // random slight tilt
+  const ox = (Math.random() - 0.5) * 30;
+  const oy = (Math.random() - 0.5) * 20;
+
+  zCounter++;
+  slot.img.src = src;
+  // intentionally do not set slot.link.href to prevent opening images on click
+
+  // If we have a container, position relative to it; otherwise use viewport coords
+  let leftPos = x + ox - size.w / 2;
+  let topPos = y + oy - size.h / 2;
+  if (trailContainer) {
+    const rect = trailContainer.getBoundingClientRect();
+    leftPos = x - rect.left + ox - size.w / 2;
+    topPos = y - rect.top + oy - size.h / 2;
+  }
+
+  slot.el.style.cssText = `
+    width:${size.w}px;
+    height:${size.h}px;
+    left:${leftPos}px;
+    top:${topPos}px;
+    z-index:${zCounter};
+    opacity:0;
+    transform:rotate(${angle}deg) scale(0.6);
+    transition:opacity .25s ease, transform .4s cubic-bezier(.16,1,.3,1);
+    border-radius:12px;
+    overflow:hidden;
+    position:absolute;
+  `;
+
+  // Force reflow then animate in
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      slot.el.style.opacity = '1';
+      slot.el.style.transform = `rotate(${angle}deg) scale(1)`;
+
+      // Fade out after delay
+      setTimeout(() => {
+        slot.el.style.transition = 'opacity .5s ease, transform .5s ease';
+        slot.el.style.opacity = '0';
+        slot.el.style.transform = `rotate(${angle + (Math.random() - 0.5) * 8}deg) scale(0.85)`;
+      }, 600 + Math.random() * 200);
+    });
+  });
+}
+
+
+
+
+
+  </script>
+
+
+
+</body>
+
+</html>
