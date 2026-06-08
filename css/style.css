@@ -298,6 +298,17 @@ h1 {
     }
 }
 
+
+@media (max-width: 380px) {
+    .hero-cta,
+    .button {
+        padding: .6rem 1rem;
+        font-size: .9rem;
+    }
+}
+
+
+
 .hero-resume {
     margin-left:1rem;
 }
